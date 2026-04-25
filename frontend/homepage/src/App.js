@@ -17,7 +17,10 @@ function App() {
       const data = await res.json();
       setAnswer(data.answer);
     } catch (err) {
+      console.log("start");
       console.error(err);
+      console.log("end");
+
       setAnswer("Error connecting to backend");
     }
   };
